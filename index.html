@@ -12,76 +12,124 @@
       margin: 40px auto;
       padding: 0 20px;
       color: #222;
+      background-color: #fff;
     }
-    h1, h2 {
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 32px;
+      margin-bottom: 12px;
       color: #111;
     }
+    p, li {
+      font-size: 1rem;
+    }
     ul {
-      padding-left: 20px;
+      padding-left: 22px;
+    }
+    strong {
+      color: #111;
+    }
+    .updated {
+      color: #555;
+      margin-bottom: 28px;
     }
   </style>
 </head>
 <body>
   <h1>Privacy Policy for Masnoon</h1>
-  <p><strong>Last updated:</strong> December 24, 2026</p>
+  <p class="updated"><strong>Last updated:</strong> December 24, 2026</p>
 
   <h2>1. Introduction</h2>
   <p>
     <strong>Masnoon</strong> is an Android application developed by Abdus Subhan.
     This Privacy Policy explains how permissions, features, third-party services, and technical data
     are handled when you use the app. For questions or data-related requests, please contact us at
-    <strong>abdussubhanw@gmail.com</strong>.
+    <strong>masnoonapp@gmail.com</strong>.
   </p>
 
   <h2>2. Permissions and How App Features Work</h2>
   <p>We request only the permissions needed for specific features to function:</p>
   <ul>
     <li>
-      <strong>Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION):</strong> Used by the Prayer Times
-      and Qibla modules to calculate prayer times and determine Qibla direction for your area.
-      Location calculation is performed on the device and is not sent to our own servers for
-      profiling or sold to third parties.
+      <strong>Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION):</strong>
+      Used by the Prayer Times and Qibla modules to calculate prayer times and determine Qibla direction
+      for your area. Location calculation is performed on the device and is not sent to our own servers
+      for profiling or sold to third parties.
     </li>
     <li>
-      <strong>Microphone / Audio (RECORD_AUDIO):</strong> Used only when you interact with voice or audio
-      functionality in the Hifz-e-Quran module. Audio input is used to support the feature and is not
-      sold to third parties.
+      <strong>Microphone / Audio (RECORD_AUDIO):</strong>
+      Used only when you interact with voice or audio functionality in the Hifz-e-Quran module.
+      Audio input is used solely to support the feature and is not sold to third parties.
     </li>
     <li>
-      <strong>Notifications, Alarms, and Reminders (POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM, USE_EXACT_ALARM, WAKE_LOCK, VIBRATE, RECEIVE_BOOT_COMPLETED, USE_FULL_SCREEN_INTENT, REQUEST_IGNORE_BATTERY_OPTIMIZATIONS):</strong>
-      Used to deliver prayer time alerts, reminders, home screen widget updates, and notifications. You
-      can manage notifications and alarms in your device settings.
+      <strong>Notifications, Alarms, and Reminders
+      (POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM, USE_EXACT_ALARM, WAKE_LOCK, VIBRATE,
+      RECEIVE_BOOT_COMPLETED, USE_FULL_SCREEN_INTENT, REQUEST_IGNORE_BATTERY_OPTIMIZATIONS):</strong>
+      Used to deliver prayer time alerts, reminders, home screen widget updates, and notifications.
+      You can manage notifications and alarms at any time in your device settings.
     </li>
     <li>
-      <strong>Media Playback (FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK):</strong> Used so
-      Quran audio playback can continue smoothly while playing media.
+      <strong>Media Playback (FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK):</strong>
+      Used so Quran audio playback can continue smoothly in the background.
     </li>
     <li>
-      <strong>Internet &amp; Storage (INTERNET, ACCESS_NETWORK_STATE, and legacy storage permissions where applicable on older Android versions):</strong>
-      Used to load online content, audio, books/news, remote data, or local/cached app data needed for
-      features.
+      <strong>Internet &amp; Storage (INTERNET, ACCESS_NETWORK_STATE, and legacy storage permissions
+      where applicable on older Android versions):</strong>
+      Used to load online content, audio, books, news, remote data, or local/cached app data needed
+      for features.
     </li>
   </ul>
 
   <h2>3. Third-Party Services and Analytics</h2>
   <p>
-    The app uses Firebase services (including Firebase Cloud Messaging, Firestore, Storage, and Firebase
-    Analytics) and may load content or images from external sources/APIs. Firebase Analytics and
-    external services may collect technical or usage information (such as app interactions,
-    device/session data, or crash/performance diagnostics) under their respective privacy policies. We
-    do not sell personal data to third parties.
+    The app uses Firebase services (including Firebase Cloud Messaging, Firestore, Storage, and
+    Firebase Analytics) and may load content or images from external sources/APIs.
+    Firebase Analytics and external services may collect technical or usage information
+    (such as app interactions, device/session data, or crash/performance diagnostics)
+    under their respective privacy policies. We do not sell personal data to third parties.
   </p>
 
-  <h2>4. Data Retention and Security</h2>
+  <h2>4. Data Collection and On-Device Processing</h2>
   <p>
-    We take reasonable steps to protect app data and retain preferences, settings, or cached data only
-    as needed for the features you use or until cleared on your device.
+    Most core features (prayer times calculation, Qibla direction, tasbih counter, etc.) process data
+    locally on your device. Location data used for prayer times and Qibla is calculated on-device
+    and is not transmitted to our servers for advertising or profiling purposes.
   </p>
 
-  <h2>5. Contact Us</h2>
+  <h2>5. Data Retention and Security</h2>
+  <p>
+    We take reasonable steps to protect app data. Preferences, settings, and cached data are retained
+    only as needed for the features you use or until you clear the app data / uninstall the app.
+  </p>
+
+  <h2>6. Your Choices</h2>
+  <p>
+    You can revoke permissions at any time through your device settings
+    (Settings → Apps → Masnoon → Permissions). You can also disable notifications and exact alarms
+    from the system settings.
+  </p>
+
+  <h2>7. Children’s Privacy</h2>
+  <p>
+    The app does not knowingly collect personal information from children under the age of 13.
+    If you believe a child has provided personal information, please contact us so we can delete it.
+  </p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. The “Last updated” date at the top will
+    indicate when the latest changes were made. Continued use of the app after changes means you
+    accept the updated policy.
+  </p>
+
+  <h2>9. Contact Us</h2>
   <p>
     If you have any questions about this Privacy Policy or how features in <strong>Masnoon</strong> work,
-    please contact the developer at <strong>abdussubhanw@gmail.com</strong>.
+    please contact the developer at <strong>masnoonapp@gmail.com</strong>.
   </p>
 </body>
 </html>
